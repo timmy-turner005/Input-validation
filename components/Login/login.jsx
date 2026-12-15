@@ -125,5 +125,3 @@ export default function Login() {
     </form>
   );
 }
-
-// another registration here
