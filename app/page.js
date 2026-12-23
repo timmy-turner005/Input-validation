@@ -5,7 +5,9 @@ export default function Home() {
   return (
     <div>
       <Header />
-      {/* <Signup /> */}
+      <Signup />
     </div>
   );
 }
+
+// this controls the main page of the application, rendering the Header and Signup components.
