@@ -9,5 +9,3 @@ export default function Home() {
     </div>
   );
 }
-
-// this controls the main page of the application, rendering the Header and Signup components.
