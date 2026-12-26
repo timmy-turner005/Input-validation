@@ -1,0 +1,36 @@
+.header {
+  margin: 2rem 0 1.5rem;
+  text-align: center;
+}
+
+.brandLink {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.logo {
+  width: 5rem;
+  height: 5rem;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 2px solid var(--border-input);
+  filter: drop-shadow(0 0 4px rgba(31, 42, 42, 0.5));
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 3rem;
+  margin: 1rem 0 0.75rem;
+  letter-spacing: 0.2rem;
+  color: var(--text-heading-page);
+}
+
+.nav {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}

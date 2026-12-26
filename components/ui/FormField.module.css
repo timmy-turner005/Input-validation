@@ -1,0 +1,41 @@
+.control {
+  margin-bottom: 1rem;
+  flex: 1 1 13rem;
+}
+
+.noMargin {
+  margin-bottom: 0;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+  color: var(--text-label);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.control input:not([type='checkbox']),
+.control select {
+  display: block;
+  width: 100%;
+  max-width: 15rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-input);
+  background-color: var(--surface-input);
+  color: var(--text-on-input);
+}
+
+.error {
+  color: var(--text-error);
+  font-size: 0.8rem;
+  min-height: 1.5rem;
+  padding-top: 0.35rem;
+}
+
+.error p {
+  margin: 0;
+}

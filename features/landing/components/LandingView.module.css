@@ -1,0 +1,299 @@
+.landing {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1.5rem 2.5rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.topBar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .landing {
+    padding: 1rem 1.25rem 2rem;
+  }
+}
+
+.card {
+  padding: 1.75rem 2rem;
+  background: var(--surface-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.card h2,
+.card h3 {
+  font-family: var(--font-heading);
+  margin-top: 0;
+  color: var(--text-primary);
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem 2rem;
+  margin: auto;
+  width: min(100%, 34rem);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.avatar {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  border: 2px solid var(--border-input);
+  background: linear-gradient(145deg, var(--accent), #253c3c);
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.35);
+}
+
+.eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+  color: var(--text-label);
+}
+
+.heroCopy h2 {
+  margin-bottom: 0.35rem;
+  font-size: 1.75rem;
+}
+
+.heroMeta {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.metaDot {
+  opacity: 0.6;
+}
+
+.roleBadge {
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  background-color: rgba(20, 123, 115, 0.45);
+  border: 1px solid var(--accent-hover);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+}
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.35rem 1.5rem;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  font-weight: 700;
+  color: var(--text-label);
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--text-primary);
+}
+
+.statSub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.columns {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-divider);
+}
+
+.sectionHeading h3 {
+  margin-bottom: 0;
+  font-size: 1.25rem;
+}
+
+.profileList {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.profileRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(155, 175, 175, 0.14);
+}
+
+.profileRow:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.profileRow dt {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--text-label);
+  flex-shrink: 0;
+}
+
+.profileRow dd {
+  margin: 0;
+  color: var(--text-primary);
+  text-align: right;
+  font-size: 0.95rem;
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.tagChip {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background-color: rgba(134, 153, 153, 0.24);
+  border: 1px solid rgba(117, 138, 138, 0.6);
+  font-size: 0.8rem;
+  color: var(--text-primary);
+}
+
+.mutedText {
+  color: var(--text-muted);
+}
+
+.accountList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.accountItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 6px;
+  background-color: rgba(20, 32, 32, 0.28);
+  border: 1px solid rgba(117, 138, 138, 0.35);
+}
+
+.isCurrent {
+  border-color: var(--accent-hover);
+  background-color: rgba(20, 123, 115, 0.22);
+}
+
+.accountName {
+  margin: 0 0 0.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.accountEmail {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.accountRole {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--text-label);
+}
+
+.activePill {
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background-color: var(--accent);
+  color: var(--text-primary);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04rem;
+}
